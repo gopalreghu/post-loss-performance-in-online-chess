@@ -1,0 +1,4 @@
+model,loss_minus_win_pp,se,games
+"loss vs win, no control",-1.2588654695336332,0.1303505707713876,1111979
+"loss vs win, controlling for earlier games today",-1.2103269668723384,0.1257410305314833,1111979
+(each 1 pt of earlier-session form carries over as),0.018086083085018995,0.0030924664017760598,1111979

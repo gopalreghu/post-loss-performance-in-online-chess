@@ -1,0 +1,39 @@
+{
+  "games_read": 1491779,
+  "games_valid": 1388009,
+  "players": 39700,
+  "expectation_params": {
+    "Blitz": {
+      "a": 0.06977954581734105,
+      "b": 1.8271351716340027
+    },
+    "Bullet": {
+      "a": 0.06170113607651482,
+      "b": 1.92527764361212
+    },
+    "Classical": {
+      "a": 0.06549848981365221,
+      "b": 1.7943463149892385
+    }
+  },
+  "pp_per_rating_point": {
+    "Blitz": 0.11405705066054682,
+    "Bullet": 0.12021540050756103,
+    "Classical": 0.11202645189589393
+  },
+  "effects": {
+    "same_session_loss_minus_win_pp": -1.4936211634462555,
+    "same_session_se": 0.09497038316898769,
+    "after_break_loss_minus_win_pp": 0.5257126343262882,
+    "after_break_se": 0.21905321404153763,
+    "tilt_that_fades_pp": -2.0193337977725436,
+    "tilt_that_fades_se": 0.2380218623829205,
+    "pairs_same_session": 1865216,
+    "pairs_after_break": 191796,
+    "players": 30932,
+    "same_session_gap_in_rating_points": -13.095386517502773,
+    "tilt_that_fades_in_rating_points": -17.704594201566938
+  },
+  "calibration_max_abs_gap_pp": 1.0562261838957587,
+  "seconds": 80.0
+}
